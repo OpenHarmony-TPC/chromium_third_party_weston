@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Weston",
+        "License": "MIT",
+        "License File": "COPYING",
+        "Version Number": "bdba2f9adaca673fd58339d8140bc04727ee279d",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://gitlab.freedesktop.org/wayland/weston.git@bdba2f9adaca673fd58339d8140bc04727ee279d",
+        "Description": "第三方软件weston，Wayland合成器"
+    }
+]
